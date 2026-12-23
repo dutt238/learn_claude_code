@@ -180,3 +180,40 @@
     .lp-hero { --s: 0.55px; }
     .lp-subtitle br { display: none; }
 }
+
+/* Video modal */
+
+.lp-modal {
+    margin: auto; /* the site-wide reset would otherwise pin it to a corner */
+    width: min(860px, 92vw);
+    padding: 0;
+    border: none;
+    border-radius: var(--radius-md);
+    background: #000000;
+    overflow: visible;
+}
+
+.lp-modal::backdrop { background: rgba(15, 15, 15, 0.75); }
+
+.lp-modal-video {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: 0;
+    border-radius: var(--radius-md);
+}
+
+.lp-modal-close {
+    position: absolute;
+    top: -2.75rem;
+    right: 0;
+    width: 2.25rem;
+    height: 2.25rem;
+    border: none;
+    border-radius: 50%;
+    background: #ffffff;
+    color: #121212;
+    font-size: 1.5rem;
+    line-height: 1;
+    cursor: pointer;
+}
