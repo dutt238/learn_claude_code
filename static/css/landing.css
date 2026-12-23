@@ -1,0 +1,182 @@
+/* Landing page hero. Sizes are measured from the design image:
+   --s is how many CSS pixels one image pixel becomes. */
+
+.lp-hero {
+    --s: 0.8px;
+    --green: #4a9d78;
+    --line: #e4e2dc;
+
+    background: #ffffff;
+    padding: calc(81 * var(--s)) 1rem calc(80 * var(--s));
+    text-align: center;
+}
+
+.lp-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: calc(10 * var(--s));
+    height: calc(43 * var(--s));
+    padding: 0 calc(24 * var(--s));
+    background: #e6f5ee;
+    border: 1px solid #b9dccb;
+    border-radius: 999px;
+    color: #2f6b52;
+    font-size: calc(20 * var(--s));
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+.lp-badge::before {
+    content: "";
+    width: calc(10 * var(--s));
+    height: calc(10 * var(--s));
+    border-radius: 50%;
+    background: var(--green);
+}
+
+.lp-title {
+    margin-top: calc(47 * var(--s));
+    color: #121212;
+    font-size: calc(72.8 * var(--s));
+    font-weight: 600;
+    line-height: calc(84 * var(--s));
+    letter-spacing: -0.02em;
+}
+
+.lp-title span {
+    display: block;
+    color: var(--green);
+}
+
+.lp-subtitle {
+    margin-top: calc(28 * var(--s));
+    color: #666666;
+    font-size: calc(27 * var(--s));
+    line-height: calc(44 * var(--s));
+}
+
+.lp-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: calc(20 * var(--s));
+    margin-top: calc(54 * var(--s));
+}
+
+.lp-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: calc(266 * var(--s));
+    height: calc(66 * var(--s));
+    padding: 0 calc(32 * var(--s));
+    background: #121212;
+    border-radius: calc(16 * var(--s));
+    color: #ffffff;
+    font-size: calc(23.5 * var(--s));
+    font-weight: 600;
+    transition: background 0.2s;
+}
+
+.lp-btn:first-child { min-width: calc(304 * var(--s)); }
+.lp-btn:hover { background: #333333; }
+
+.lp-mockup {
+    max-width: calc(1000 * var(--s));
+    margin: calc(73 * var(--s)) auto 0;
+    padding: calc(27 * var(--s));
+    background: #f7f7f5;
+    border: 1px solid var(--line);
+    border-radius: calc(24 * var(--s));
+    text-align: left;
+    line-height: 1.4;
+}
+
+.lp-dots {
+    display: flex;
+    gap: calc(10.5 * var(--s));
+    margin-bottom: calc(24 * var(--s));
+}
+
+.lp-dots span {
+    width: calc(16 * var(--s));
+    height: calc(16 * var(--s));
+    border-radius: 50%;
+    background: #e59a97;
+}
+
+.lp-dots span:nth-child(2) { background: #f1ca80; }
+.lp-dots span:nth-child(3) { background: #abdfca; }
+
+.lp-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: calc(17.5 * var(--s));
+}
+
+.lp-stat,
+.lp-chart {
+    background: #ffffff;
+    border: 1px solid var(--line);
+    border-radius: calc(16 * var(--s));
+}
+
+.lp-stat {
+    min-height: calc(153 * var(--s));
+    padding: calc(21 * var(--s)) calc(26 * var(--s));
+}
+
+.lp-label,
+.lp-note {
+    color: #999999;
+    font-size: calc(19 * var(--s));
+}
+
+.lp-value {
+    color: #121212;
+    font-size: calc(32 * var(--s));
+    font-weight: 600;
+    margin: calc(3 * var(--s)) 0;
+}
+
+.lp-note-up { color: #d25750; }
+.lp-note-left { color: var(--green); }
+
+.lp-chart {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: calc(14.5 * var(--s));
+    min-height: calc(156 * var(--s));
+    margin-top: calc(17 * var(--s));
+    padding: 0 calc(26 * var(--s)) 0 calc(14 * var(--s));
+}
+
+.lp-row {
+    display: grid;
+    grid-template-columns: calc(98 * var(--s)) 1fr;
+    align-items: center;
+    gap: calc(3 * var(--s));
+    color: #666666;
+    font-size: calc(20 * var(--s));
+    line-height: calc(27 * var(--s));
+}
+
+.lp-row > span:first-child { text-align: center; }
+
+.lp-track {
+    height: calc(13 * var(--s));
+    background: #f0efea;
+    border-radius: 999px;
+}
+
+.lp-bar {
+    display: block;
+    height: 100%;
+    border-radius: 999px;
+}
+
+@media (max-width: 600px) {
+    .lp-hero { --s: 0.55px; }
+    .lp-subtitle br { display: none; }
+}
